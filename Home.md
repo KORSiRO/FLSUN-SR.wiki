@@ -5,3 +5,4 @@
 # Bienvenue sur le Wiki de la FLSUN-SR !  
 
 # Firmware
+[Firmware FLSUN SR](https://github.com/KORSiRO/FLSUN-SR/wiki/_Firmware)
