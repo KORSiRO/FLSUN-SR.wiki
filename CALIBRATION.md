@@ -81,7 +81,7 @@
 - Chauffer le lit à votre température d'impression
 - Déplacer la buse à la hauteur Z=0
 - Placer un papier et ajuster le Z-Offset
-- Une fois la valeur Z-Offset trouvée entrer la commaande
+- Une fois la valeur Z-Offset trouvée entrer la commande
   - `M851 Z-…` *(remplacer … par votre valeur)*
 - Sauvegarder avec la commande 
   - `M500`
