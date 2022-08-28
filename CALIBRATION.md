@@ -97,7 +97,7 @@ Ajustez votre Z-Offset depuis Pronterface, Octoprint ou depuis l'écran de la SR
 
 ***Le flow ou débit est le volume de filament qui est extrudé.  
 Le débit est fournis par votre slicer selon les paramètres que vous sélectionnez.  
-Nous allons voir comment imprimer un modèle qui va vous permettre de calculer le débit de filament.***
+Nous allons voir comment imprimer un modèle et paramétrer votre slicer pour vous permettre de calculer le débit de filament.***
 
 **1.** Commencez par télécharger ce cube au format STL : [Cube flow](https://www.mediafire.com/file/7y6nyk1ujgik85w/cube+flow.stl/file)  
 **2.** Ouvrez le STL sous Cura (ou autre slicer) et modifiez les paramètres d'impression afin de passer d'un cube plein à un cube creux avec une seul paroi par côté et une seule couche pour le dessous en suivant les indications ci-dessous.
