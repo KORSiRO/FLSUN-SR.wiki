@@ -6,7 +6,7 @@
   <img src="https://user-images.githubusercontent.com/62854582/167669092-4a8a8bbb-ee5d-487c-b9f2-bc66dcab2f81.png" width="1666"/>  
 </p> 
  
-***Si vous souhaitez utiliser Pronterface, il vous suffit de connecter votre imprimante en USB à votre PC et de lancer "Pronterface".  
+***Pour utiliser Pronterface, il vous suffit de connecter votre imprimante en USB à votre PC et de lancer "Pronterface".  
 Établir la connexion entre les deux en choisissant le bon port COM et le Baudrate qui convient.***  
 <img src="https://user-images.githubusercontent.com/62854582/187065631-1000f874-3574-4e21-bb34-aafe0d84e45d.png" width="400"/>   
 
