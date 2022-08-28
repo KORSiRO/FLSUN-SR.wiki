@@ -12,7 +12,7 @@
 
 ***Si vous utilisez Octoprint il vous suffit de vous rendre dans le Terminal depuis la page web d'Octoprint et de suivre les mêmes procédures.***
 
-# 1. PID buse
+# 1. PID Buse
 
 - Entrez la commande
    - `M106 E0 S255` *(mise en route du ventilateur de la buse)*
