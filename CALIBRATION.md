@@ -64,7 +64,7 @@
 
 `Après avoir réalisé la Delta Calibration, vous devriez avoir une valeur "std dev:"`  
 `Si cette valeur est supérieur à 0.2 c'est qu'il y un problème de structure sur votre machine`  
-`La valeur obtenue doit être de 0.08 ou moins`  
+`La valeur obtenue doit être d’environ 0.08 ou moins`  
 - Attendre la fin de la calibration et enregistrer avec la commande  
   - `M500`
 - Effectuez ensuite un Bed Leveling et sauvegardez
