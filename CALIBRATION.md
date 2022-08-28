@@ -80,8 +80,10 @@
 - Réglez votre Z Offset :
 - Désactiver les Endstops avec la commande 
   - `M211 S0`
-- Chauffer la buse à votre température d'impression (sans filament pour éviter qu'il ne coule de la buse)
-- Chauffer le lit à votre température d'impression
+- Chauffer la buse à votre température d'impression *(sans filament pour éviter qu'il ne coule de la buse)* avec la commande  
+  - `M109 S…`
+- Chauffer le lit à votre température d'impression avec la commande  
+  - `M140 S…`
 - Déplacer la buse à la hauteur Z=0
 - Placer un papier et ajuster le Z-Offset
 - Une fois la valeur Z-Offset trouvée entrer la commande
