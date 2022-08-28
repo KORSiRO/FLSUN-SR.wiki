@@ -69,7 +69,9 @@
   - `M500`
 - Effectuez ensuite un Bed Leveling et sauvegardez
 
-**Si besoin, se référer au document :** [Delta Calibration Calculator](https://github.com/Guilouz/Marlin-SuperRacer-MKS-Nano-V3/files/8146727/Delta.Calibration.Calculator.zip) *(Guilouz)* 
+**Si besoin, se référer aux documents :**  
+- [Delta Calibration Calculator](https://github.com/Guilouz/Marlin-SuperRacer-MKS-Nano-V3/files/8146727/Delta.Calibration.Calculator.zip) *(Guilouz)*  
+- [Delta Calibration](https://github.com/Foxies-CSTL/Marlin_2.1.x/wiki/2.SETTINGS-THE-PRINTER#24-dimensions) *(Foxies)*
 
 # 5. Z-Offset
 
