@@ -86,7 +86,7 @@
 - Réactiver les Endstops avec la commande  
   - `M121 S0`
 
-# 6. Flow ou  débit
+# 6. Flow / débit
 
 ***Le flow ou débit est le volume de filament qui est extrudé.  
 Le débit est fournis par votre slicer selon les paramètres que vous sélectionnez.  
@@ -110,7 +110,7 @@ Nous allons voir comment imprimer un modèle qui va vous permettre de calculer l
 - Remplissage `0%`
 - Débit `100%`  
 
-**Si besoin se référer au document [Calibration du débit/flow avec Cura](https://github.com/KORSiRO/FLSUN-SR/blob/main/Calibration/Calibration%20du%20d%C3%A9bit%20avec%20Cura.pdf)**
+**Se référer au document [Calibration du débit/flow avec Cura](https://github.com/KORSiRO/FLSUN-SR/blob/main/Calibration/Calibration%20du%20d%C3%A9bit%20avec%20Cura.pdf) pour le calcul de votre débit**
 
 
 # Liens utiles
