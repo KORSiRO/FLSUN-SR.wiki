@@ -76,15 +76,17 @@
 - Ajustez votre Z-Offset directement depuis Octoprint ou depuis l'écran de la SR
 - Réglez votre Z Offset :
 - Désactiver les Endstops avec la commande 
-  - `M121 S0`
+  - `M211 S0`
 - Chauffer la buse à votre température d'impression (sans filament pour éviter qu'il ne coule de la buse)
 - Chauffer le lit à votre température d'impression
 - Déplacer la buse à la hauteur Z=0
-- Placer un papier et ajuster le Z-Offset depuis l'écran de la SR
+- Placer un papier et ajuster le Z-Offset
+- Une fois la valeur Z-Offset trouvée entrer la commaande
+  - `M851 Z-…` *(remplacer … par votre valeur)*
 - Sauvegarder avec la commande 
   - `M500`
 - Réactiver les Endstops avec la commande  
-  - `M121 S0`
+  - `M211 S1`
 
 # 6. Flow / débit
 
