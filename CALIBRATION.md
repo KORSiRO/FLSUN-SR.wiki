@@ -108,8 +108,9 @@ Nous allons voir comment imprimer un modèle qui va vous permettre de calculer l
 - Couches supérieures `0`
 - Couches inférieures `1`
 - Remplissage `0%`
-- Débit `100%`
+- Débit `100%`  
 
+**Si besoin se référer au document [Calibration du débit/flow avec Cura](https://github.com/KORSiRO/FLSUN-SR/blob/main/Calibration/Calibration%20du%20d%C3%A9bit%20avec%20Cura.pdf)
 
 
 # Liens utiles
@@ -117,4 +118,3 @@ Nous allons voir comment imprimer un modèle qui va vous permettre de calculer l
 - [Delta Calibration](https://github.com/Foxies-CSTL/Marlin_2.0.x/wiki/2.SETTINGS-THE-PRINTER#21-delta-calibration) *(Foxies)*
 - [Calibration et réglages](https://github.com/Foxies-CSTL/Marlin_2.0.x/wiki/2.SETTINGS-THE-PRINTER) (*Foxies*)
 - [Vidéo Delta Calibration](https://www.youtube.com/watch?v=kgCOhYoABYo&ab_channel=IAMAMAKER) (*IAMAMAKER*)
-- [Calibration du débit/flow avec Cura](https://github.com/KORSiRO/FLSUN-SR/blob/main/Calibration/Calibration%20du%20d%C3%A9bit%20avec%20Cura.pdf)  
