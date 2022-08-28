@@ -78,7 +78,6 @@
 
 Ajustez votre Z-Offset depuis Pronterface, Octoprint ou depuis l'écran de la SR  
 
-- Réglez votre Z Offset :
 - Désactiver les Endstops avec la commande 
   - `M211 S0`
 - Chauffer la buse à votre température d'impression *(sans filament pour éviter qu'il ne coule de la buse)* avec la commande  
