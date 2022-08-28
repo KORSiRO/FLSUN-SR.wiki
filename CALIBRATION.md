@@ -105,8 +105,6 @@ Nous allons voir comment imprimer un modèle et paramétrer votre slicer pour vo
   <img src="https://user-images.githubusercontent.com/62854582/187071357-f24b6167-ee26-4066-b9e4-61472c187431.png" width="1000"/>  
 </p>  
 
-**Sous Cura :**  
-
 - Hauteur de couche `0.2`
 - Largeur de ligne `100%`
 - Épaisseur de la paroi `0.4`
