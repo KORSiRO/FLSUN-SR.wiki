@@ -76,7 +76,8 @@
 
 # 5. Z-Offset
 
-- Ajustez votre Z-Offset directement depuis Octoprint ou depuis l'écran de la SR
+Ajustez votre Z-Offset depuis Pronterface, Octoprint ou depuis l'écran de la SR  
+
 - Réglez votre Z Offset :
 - Désactiver les Endstops avec la commande 
   - `M211 S0`
