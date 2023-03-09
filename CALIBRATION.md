@@ -99,7 +99,7 @@ Ajustez votre Z-Offset depuis Pronterface, Octoprint ou depuis l'écran de la SR
 Le débit est fournis par votre slicer selon les paramètres que vous sélectionnez.  
 Nous allons voir comment imprimer un modèle et paramétrer votre slicer pour vous permettre de calculer le débit de filament.***
 
-**1.** Commencez par télécharger ce cube au format STL : [Cube flow](https://www.mediafire.com/file/7y6nyk1ujgik85w/cube+flow.stl/file)  
+**1.** Commencez par télécharger ce cube au format STL : [Cube flow](https://github.com/KORSiRO/FLSUN-SR/raw/main/Calibration/cube%20flow.stl)  
 **2.** Ouvrez le STL sous Cura (ou autre slicer) et modifiez les paramètres d'impression afin de passer d'un cube plein à un cube creux avec une seul paroi par côté et une seule couche pour le dessous en suivant les indications ci-dessous.
 <p align="center">  
   <img src="https://user-images.githubusercontent.com/62854582/187071357-f24b6167-ee26-4066-b9e4-61472c187431.png" width="1000"/>  
