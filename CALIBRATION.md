@@ -10,6 +10,7 @@
 Établir la connexion entre les deux en choisissant le bon port COM et le Baudrate qui convient.***  
 <img src="https://user-images.githubusercontent.com/62854582/187065631-1000f874-3574-4e21-bb34-aafe0d84e45d.png" width="400"/>   
 
+***Pour stopper l'affichage en continue de `Not SD Printing`, lancer la commande `M27 S0`***  
 ***Si vous utilisez Octoprint il vous suffit de vous rendre dans le Terminal depuis la page web d'Octoprint et de suivre les mêmes procédures.***
 
 # 1. PID Buse
